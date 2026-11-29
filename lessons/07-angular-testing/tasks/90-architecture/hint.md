@@ -54,13 +54,6 @@ describe('architecture', () => {
 
 ---
 
-- **Fix what the test finds** `notifier.ts` imports `NotificationHost{:ts}`, and `notification-host.ts` imports `Notifier{:ts}` back. Break the cycle:
-  - Move the types `Notification{:ts}` and `NotificationKind{:ts}` into their own file `notification.ts` and import them from there. Update `libs/core/src/index.ts` to export the types from the new file.
-  - Let `NotificationHost{:ts}` stop injecting `Notifier{:ts}`. Give it an `input.required<Notification[]>(){:ts}` named `notifications` and an `output<number>(){:ts}` named `dismissed`. Use both in `notification-host.html`.
-  - In `Notifier{:ts}` set the input with `hostRef.setInput('notifications', ...){:ts}`, subscribe to `dismissed` and call `detectChanges(){:ts}` after each change (a small private method `renderHost(){:ts}` avoids repeating it).
-
----
-
 - **Cache the test**
 
 ```json

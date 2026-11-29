@@ -19,6 +19,8 @@ Split the code of `bookmonkey-client` into libraries. Two npm scripts do the rep
 
 - **Move the code** Open `tools/tasks/move-to-libs.mjs`, read what it moves where, and run `npm run task:move-to-libs{:bash}`. Afterwards the folder `workshop-support/` is gone and the old `@workshop-support` alias is removed.
 
+  **Tip (Windows and Linux):** If moving the files fails, your IDE probably holds a file lock on them. We saw this with JetBrains IDEs (e.g. WebStorm, IntelliJ IDEA). Close the IDE, run the script again and reopen the IDE afterwards.
+
 ---
 
 - **Review and commit** The script changed a lot. Take your time and review every change before you commit. Check that files were moved and not rewritten, and that only imports changed in the apps. Then **commit the move** as its own commit. Small commits with a clear message are how you work in a real team, and they let you undo one step without losing the other.

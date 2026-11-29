@@ -12,7 +12,7 @@ Some code depends on **time**: the `App{:ts}` (`apps/bookmonkey-client/src/app/a
 
 ---
 
-- **Render the app** `const screen = await render(App, { providers: [provideRouter([])] }){:ts}` (`render{:ts}` from `vitest-browser-angular`). The timer starts in the constructor, so the fake clock must be installed before rendering.
+- **Render the app** `const screen = await render(App, { providers: [provideRouter([])] }){:ts}` (`render{:ts}` from `vitest-browser-angular`, which is already installed and was introduced in the previous bonus task. It creates the component and waits until it is stable). The timer starts in the constructor, so the fake clock must be installed before rendering.
 
 ---
 

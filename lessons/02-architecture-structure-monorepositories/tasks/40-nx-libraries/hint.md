@@ -67,6 +67,12 @@ git commit -m "chore: generate libraries with nx"
 npm run task:move-to-libs
 ```
 
+**Windows and Linux:** Moving the folders fails if your IDE holds a file lock on them. We saw this with JetBrains IDEs (e.g. WebStorm, IntelliJ IDEA). Close the IDE (and other programs that watch the project folder), run the script again and reopen the IDE afterwards. If the script stopped halfway, return to the clean state first (this throws away uncommitted changes):
+
+```bash
+git reset --hard
+```
+
 The script (`tools/tasks/move-to-libs.mjs`) uses `git mv{:bash}`, so Git keeps the history. It also:
 
 - deletes the unused `workshop-support/books/book.ts` and the old `public_api.ts`

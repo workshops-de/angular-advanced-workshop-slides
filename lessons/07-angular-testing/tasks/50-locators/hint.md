@@ -1,11 +1,11 @@
-- **Render the page** `render{:ts}` comes from `vitest-browser-angular`, `page{:ts}` from `vitest/browser`.
+- **Render the page** `TestBed{:ts}` comes from `@angular/core/testing`, `page{:ts}` from `vitest/browser`.
 
 ```ts
 // books-page-search.spec.ts
+import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { of } from 'rxjs';
 import { page } from 'vitest/browser';
-import { render } from 'vitest-browser-angular';
 import { Book } from '../book';
 import { BooksClient } from '../books-client';
 import { BooksPage } from './books-page';
@@ -29,9 +29,14 @@ describe('BooksPage search', () => {
   async function renderBooksPage() {
     const booksClient = { list: () => of([mobyDick, friends]) };
 
-    return render(BooksPage, {
+    TestBed.configureTestingModule({
       providers: [provideRouter([]), { provide: BooksClient, useValue: booksClient }]
     });
+
+    const fixture = TestBed.createComponent(BooksPage);
+    await fixture.whenStable();
+
+    return fixture;
   }
 });
 ```
@@ -60,8 +65,8 @@ it('keeps only the books matching the search term', async () => {
   await page.getByRole('searchbox').fill('Moby');
 
   await expect.element(page.getByRole('heading', { level: 3, name: mobyDick.title })).toBeVisible();
-  await expect
-    .element(page.getByRole('heading', { level: 3, name: friends.title }))
-    .not.toBeInTheDocument();
+
+  const bookCards = page.getByRole('heading', { level: 3 });
+  await expect.poll(() => bookCards.elements().length).toBe(1);
 });
 ```

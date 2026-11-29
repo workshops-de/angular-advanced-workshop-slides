@@ -1,14 +1,12 @@
-- **Configure the `TestBed`{:ts}** The fake config only needs the `resource.value` signal that `BooksClient{:ts}` reads.
+- **Configure the `TestBed{:ts}`** `BooksClient{:ts}` calls a static url, so only the HTTP providers are needed.
 
 ```ts
 // books-client.parse.spec.ts
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
-import { signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { Book } from './book';
 import { BooksClient } from './books-client';
-import { BooksConfig } from './books-config';
 
 describe('BooksClient list()', () => {
   let booksClient: BooksClient;
@@ -25,11 +23,7 @@ describe('BooksClient list()', () => {
     TestBed.configureTestingModule({
       providers: [
         provideHttpClient(),
-        provideHttpClientTesting(),
-        {
-          provide: BooksConfig,
-          useValue: { resource: { value: signal({ apiUrl: 'http://localhost:4730' }) } }
-        }
+        provideHttpClientTesting()
       ]
     });
 

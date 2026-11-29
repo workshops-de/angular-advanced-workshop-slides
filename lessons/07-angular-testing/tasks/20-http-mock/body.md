@@ -12,9 +12,8 @@ npx nx test feature-books
 
 ---
 
-- **Configure the `TestBed`{:ts}** in a `beforeEach(){:ts}`:
+- **Configure the `TestBed{:ts}`** in a `beforeEach(){:ts}`:
   - Provide `provideHttpClient(){:ts}` and `provideHttpClientTesting(){:ts}`.
-  - `BooksClient{:ts}` reads the API url from `BooksConfig{:ts}`. Provide a fake `BooksConfig{:ts}` so the test does not need the real runtime configuration.
   - Inject `BooksClient{:ts}` and `HttpTestingController{:ts}`.
 - **Verify open requests** with `httpMock.verify(){:ts}` in an `afterEach(){:ts}`. It fails the test when a request was never answered.
 
@@ -22,7 +21,7 @@ npx nx test feature-books
 
 - **Test the happy path** `it('loads books via GET', ...){:ts}`:
   - Call `list(){:ts}` and collect the result.
-  - Expect exactly one `GET{:ts}` request to the books endpoint and answer it with `flush(){:ts}`.
+  - Expect exactly one `GET{:ts}` request to the books endpoint (_http://localhost:4730/books_) and answer it with `flush(){:ts}`.
   - Assert that the result equals the flushed books.
 
 ---
