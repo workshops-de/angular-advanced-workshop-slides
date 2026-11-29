@@ -1,8 +1,4 @@
-So far the components called store methods. The Events plugin works like Redux: a view dispatches an event, reducers update the state, event handlers run side effects. You build a Book Search page with it.
-
-- **Create the page and route** Add `BookSearchPage{:ts}` in `libs/feature-books/src/lib/book-search-page/` and register it as lazy route `search{:ts}`. Add a link to the sidebar. The page has a search input and a book grid.
-
----
+So far the components called store methods. The Events plugin works like Redux: a view dispatches an event, reducers update the state, event handlers run side effects. The `BookSearchPage{:ts}` (route _/books/search_) is already prepared. You build the store behind it.
 
 - **Define the events** Create `book-search.events.ts` with `eventGroup{:ts}` from `@ngrx/signals/events`:
   - `searchQueryUpdated{:ts}` with `{ query: string }{:ts}`
@@ -17,4 +13,4 @@ So far the components called store methods. The Events plugin works like Redux: 
 
 ---
 
-- **Dispatch from the page** Provide the store in the page, create the dispatcher with `injectDispatch(bookSearchEvents){:ts}` and call `searchQueryUpdated({ query }){:ts}` on every `input` event. Bind `store.books(){:ts}` and `store.isLoading(){:ts}` in the template.
+- **Connect the page** Provide the store in `BookSearchPage{:ts}` and create the dispatcher with `injectDispatch(bookSearchEvents){:ts}`. Dispatch `searchQueryUpdated({ query }){:ts}` in `search(){:ts}` and replace the placeholder signals `books{:ts}` and `isLoading{:ts}` with `store.books(){:ts}` and `store.isLoading(){:ts}`.

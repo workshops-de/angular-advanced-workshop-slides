@@ -1,17 +1,4 @@
-- **Page, route and sidebar** `BooksClient.search(){:ts}` is already prepared. It queries `books?q=...`.
-
-```ts
-// book.routes.ts
-{
-  path: 'search',
-  loadComponent: () => import('./book-search-page/book-search-page').then(c => c.BookSearchPage)
-},
-```
-
-```ts
-// libs/ui/src/lib/sidebar/sidebar.ts
-pageLinks = signal({ /* ... */ booksSearch: '/books/search' });
-```
+- **Prepared page** `BookSearchPage{:ts}`, its route and the sidebar link are already in place. `BooksClient.search(){:ts}` queries `books?q=...`.
 
 ---
 
@@ -65,7 +52,7 @@ export const BookSearchStore = signalStore(
 
 ---
 
-- **Dispatch from the page**
+- **Connect the page**
 
 ```ts
 @Component({ /* ... */ providers: [BookSearchStore] })
@@ -80,9 +67,11 @@ export class BookSearchPage {
 ```
 
 ```html
-<input
-  class="search-field"
-  type="search"
-  (input)="search($event.target.value)"
-/>
+@if (store.isLoading()) {
+<p>Searching...</p>
+}
+
+@for (book of store.books(); track book.id) {
+  <!-- ... -->
+}
 ```
