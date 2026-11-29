@@ -41,6 +41,8 @@ npx nx g @nx/workspace:move --projectName=rating --destination=apps/rating
 }
 ```
 
+This file belongs to the Micro Frontend setup of `rating`. We dive into it later in the Micro Frontends lesson. Right now it only needs the new path.
+
 ```js
 // apps/rating/federation.config.mjs
 './Rating': './apps/rating/src/app/rating/rating.ts'

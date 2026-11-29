@@ -14,7 +14,7 @@ Turn the Angular CLI workspace into an Nx mono-repo and move both apps into the 
 
 - **Fix the leftover paths** The generator does not update every reference. Run `nx build bookmonkey-client{:bash}` and fix what breaks:
   - the `@workshop-support` path alias in `tsconfig.json`
-  - the exposed file path in the `rating` federation config
+  - the file path in `apps/rating/federation.config.mjs`. What this file does is part of the Micro Frontends lesson later on. For now only replace `projects/` with `apps/`.
   - the `tsconfig.spec.json` lookup of the Vitest setup in `vite.config.mts`
 
 ---
