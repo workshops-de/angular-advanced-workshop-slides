@@ -89,7 +89,7 @@ providers: [
 
 ---
 
-- **Write down the decision** Use `docs/adr/0001-feature-structure-and-nx-monorepo.md` as a template. Write down the options, your decision and the consequences, for example one extra request and a file outside the type system.
+- **Write down the decision** Use `docs/adr/0001-feature-structure.md` as a template. Write down the options, your decision and the consequences, for example one extra request and a file outside the type system.
 
 ```bash
 npx nx run-many -t lint build test

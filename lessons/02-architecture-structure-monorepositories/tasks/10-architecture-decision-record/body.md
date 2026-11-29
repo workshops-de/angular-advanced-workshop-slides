@@ -1,18 +1,18 @@
-Write down the architecture decisions of this lesson in an ADR, before you change any code. The decisions are: a feature-based structure and a mono-repo with Nx.
+Write down the architecture decision of this lesson in an ADR, before you change any code. The decision: structure the code by feature instead of by layer.
 
-- **Create the ADR file** Add `docs/adr/0001-feature-structure-and-nx-monorepo.md`. The number keeps decisions in order, the name says what was decided.
-
----
-
-- **Describe the context** Add a title and the header with `Status` and `Last Update`. Then explain the problem: the app grows, a second app exists and several teams work in the same code. List what you need from the solution.
+- **Create the ADR file** Add `docs/adr/0001-feature-structure.md`. The number keeps decisions in order, the name says what was decided.
 
 ---
 
-- **Compare the options** Compare at least two options for each question in a table with a short description and the downsides: layers or feature slices for the code structure, and multi-repo, mono-repo without a tool or mono-repo with Nx for the repository.
+- **Describe the context** Add a title and the header with `Status` and `Last Update`. Then explain the problem: the app grows, a second app exists and several teams work in the same code. List what you need from the structure.
 
 ---
 
-- **Make the decision** Write down what you decide. Keep it short and use a numbered list.
+- **Compare the options** Compare at least two options for the code structure in a table with a short description and the downsides, for example layers and feature slices.
+
+---
+
+- **Make the decision** Write down what you decide. Keep it short, one or two sentences.
 
 ---
 

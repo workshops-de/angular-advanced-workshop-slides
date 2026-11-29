@@ -20,4 +20,4 @@ The libraries exist, but nothing stops a feature from importing another feature.
 
 ---
 
-- **Write down the rules** Replace the follow-up note of `docs/adr/0001-feature-structure-and-nx-monorepo.md` with a section _Module boundaries_ that contains your tag table and the allowed dependencies. Then run `nx run-many -t lint build test{:bash}` and **commit** your work.
+- **Write down the rules** Replace the follow-up note of `docs/adr/0001-feature-structure.md` with a section _Module boundaries_ that contains your tag table and the allowed dependencies. Then run `nx run-many -t lint build test{:bash}` and **commit** your work.
