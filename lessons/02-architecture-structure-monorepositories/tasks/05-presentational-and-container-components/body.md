@@ -4,7 +4,7 @@ Read the code of the book feature and sort its components into _presentational_ 
 
 ---
 
-- **Inspect the components** Open the folders in `apps/bookmonkey-client/src/app/books/`. For each component, check three things: does it call `inject(){:ts}`, does it declare `input(){:ts}` or `output(){:ts}`, and what does its template render?
+- **Inspect the components** Open the folders in `projects/bookmonkey-client/src/app/books/`. For each component, check three things: does it call `inject(){:ts}`, does it declare `input(){:ts}` or `output(){:ts}`, and what does its template render?
 
 ---
 
