@@ -2,6 +2,13 @@
 
 Alle nennenswerten Änderungen an den Workshop-Lessons. Automatisch aus den Conventional Commits erzeugt (semantic-release).
 
+# [1.10.0](https://github.com/workshops-de/angular-advanced-workshop-slides/compare/v1.9.1...v1.10.0) (2026-11-29)
+
+
+### Features
+
+* add inter-store communication task with detailed instructions and hints ([a18a958](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/a18a9582bfe697783d40c18098f7eda7ceeb4efc))
+
 ## [1.9.1](https://github.com/workshops-de/angular-advanced-workshop-slides/compare/v1.9.0...v1.9.1) (2026-11-29)
 
 
