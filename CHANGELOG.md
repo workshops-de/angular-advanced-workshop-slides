@@ -2,6 +2,27 @@
 
 Alle nennenswerten Änderungen an den Workshop-Lessons. Automatisch aus den Conventional Commits erzeugt (semantic-release).
 
+# [1.9.0](https://github.com/workshops-de/angular-advanced-workshop-slides/compare/v1.8.1...v1.9.0) (2026-11-29)
+
+
+### Bug Fixes
+
+* clarify file path updates in Nx migration instructions for Micro Frontends ([e5c2e2a](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/e5c2e2a3f765f334ba8bacd866b0eb0cc7a778b5))
+* correct path in component inspection instructions ([c402761](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/c402761b66d5f1f5b217e3fde0fc167b32705fb0))
+* update body and hint files for BookSearchPage to clarify event handling and connection ([5399413](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/5399413fae17480769eb16c77d1aeec6c14943e2))
+* update library creation instructions for architecture tests to use npm script ([535cc13](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/535cc130f5679a289534603e98c89c1bb5bd1f0c))
+* update Nx initialization instructions to clarify lint target absence ([bc81c0e](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/bc81c0e766c7516949166e9de718745affdee12d))
+* update references in ADR and hint files for consistency in feature structure documentation ([2b9ced8](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/2b9ced8aa4daebd105a335c55453b8da2fb6e412))
+* update subproject commit reference in sample-solution ([35befcb](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/35befcb62719631007e69f8c56eb732174b3617c))
+* update subproject commit reference in sample-solution ([79767c7](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/79767c7a054a28eb04606bb887cf401a8bf07a6e))
+* update subproject commit reference in sample-solution ([6a5c92d](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/6a5c92da5fab288ea3d2719d29b0a74e4c87e382))
+
+
+### Features
+
+* add Playwright and E2E testing setup with architecture tests ([8f0f950](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/8f0f950799b79efee6588f41ef89c49ff9adc56f))
+* update task instructions and hints for better clarity and usability ([f0d5e7a](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/f0d5e7a96e315355acd9fb2bf97b867aa5808091))
+
 ## [1.8.1](https://github.com/workshops-de/angular-advanced-workshop-slides/compare/v1.8.0...v1.8.1) (2026-11-27)
 
 
