@@ -2,6 +2,13 @@
 
 Alle nennenswerten Änderungen an den Workshop-Lessons. Automatisch aus den Conventional Commits erzeugt (semantic-release).
 
+## [1.9.1](https://github.com/workshops-de/angular-advanced-workshop-slides/compare/v1.9.0...v1.9.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* update preparation instructions and enhance clarity in lesson focus ([c5ccb75](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/c5ccb75db436555220082d9663d6905c306ccb70))
+
 # [1.9.0](https://github.com/workshops-de/angular-advanced-workshop-slides/compare/v1.8.1...v1.9.0) (2026-11-29)
 
 
