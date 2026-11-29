@@ -1,4 +1,4 @@
-- **Initialize Nx** Answer the prompts of `nx init{:bash}` like this: cacheable operations `build,test,lint`, no Nx Cloud, no plugins. Nx detects the Angular CLI workspace and converts it.
+- **Initialize Nx** Answer the prompts of `nx init{:bash}` like this: cacheable operations `build,test`, no Nx Cloud, no plugins. Nx only lists targets that exist, and the workspace has no `lint` target yet, so it cannot be selected. Nx detects the Angular CLI workspace and converts it.
 
 ```bash
 npx nx init
@@ -16,8 +16,7 @@ npx nx init
 {
   "targetDefaults": {
     "build": { "cache": true, "dependsOn": ["^build"] },
-    "test": { "cache": true },
-    "lint": { "cache": true }
+    "test": { "cache": true }
   }
 }
 ```

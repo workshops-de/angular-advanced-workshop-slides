@@ -1,6 +1,6 @@
 Turn the Angular CLI workspace into an Nx mono-repo and move both apps into the standard `apps/` folder. Nx packages are already installed, so you only run commands.
 
-- **Initialize Nx** Run `nx init{:bash}` in the project root. Mark `build{:bash}`, `test{:bash}` and `lint{:bash}` as cacheable and skip Nx Cloud and AI agent setup.
+- **Initialize Nx** Run `nx init{:bash}` in the project root. Mark `build{:bash}` and `test{:bash}` as cacheable and skip Nx Cloud and AI agent setup. There is no `lint{:bash}` target yet, so Nx does not offer it. Linting comes in a later task.
 
 ---
 
