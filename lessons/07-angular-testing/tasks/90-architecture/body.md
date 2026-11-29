@@ -4,11 +4,7 @@ ArchUnitTS reads your source files through the file system. That needs Node, but
 
 ---
 
-- **Create the library** Generate `architecture-tests` with `@nx/angular:library` in `libs/architecture-tests`, tag `type:test`, unit test runner `vitest-analog`. Check the flags with `--help` first.
-
----
-
-- **Make it run in Node** The generator sets up a test config like in the other libraries. Open the generated `vite.config.mts` and make sure that **no** browser is configured (`test.browser{:ts}`) and that the `environment{:ts}` is `node{:ts}`. Remove everything the generator created that you do not need (for example a sample component).
+- **Create the library** Run `npm run task:create-architecture-lib{:bash}`. The script generates `libs/architecture-tests` with the Nx library generator and sets it up to run in Node. Skim `tools/tasks/create-architecture-lib.mjs` and `libs/architecture-tests/vite.config.mts` to see what it did.
 
 ---
 

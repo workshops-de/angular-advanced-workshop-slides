@@ -1,27 +1,10 @@
 - **Create the library**
 
 ```bash
-npx nx g @nx/angular:library architecture-tests --directory=libs/architecture-tests --tags=type:test --unitTestRunner=vitest-analog --dry-run
+npm run task:create-architecture-lib
 ```
 
-Check the `--dry-run` output, then run it without the flag. If the generator adds a sample component, a path alias in `tsconfig.base.json` or changes to `package.json`, undo these changes. The library imports no code, it only reads files.
-
----
-
-- **Make it run in Node** The relevant part of `libs/architecture-tests/vite.config.mts`:
-
-```ts
-test: {
-  name: 'architecture-tests',
-  watch: false,
-  globals: true,
-  environment: 'node',
-  include: ['{src,tests}/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
-  setupFiles: ['src/test-setup.ts']
-}
-```
-
-There must be no `browser{:ts}` block and no `browserMode: true{:ts}` in `test-setup.ts`.
+The script removes the sample component and the path alias, because the library imports no code, it only reads files. In `libs/architecture-tests/vite.config.mts` the tests run with `environment: 'node'{:ts}` and without a `browser{:ts}` block.
 
 ---
 
