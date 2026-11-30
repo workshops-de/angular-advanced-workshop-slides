@@ -4,3 +4,8 @@ category: General
 preparation: false
 estimated_time_in_minutes: 10
 always_unlocked: false
+
+# German translations: *.de.md next to each file, title below
+translations:
+  de:
+    title: 'UI/UX-Stolperfallen'

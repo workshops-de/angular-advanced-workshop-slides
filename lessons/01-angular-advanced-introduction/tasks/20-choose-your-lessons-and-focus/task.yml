@@ -4,3 +4,8 @@ category: General
 preparation: false
 estimated_time_in_minutes: 15
 always_unlocked: true
+
+# German translations: *.de.md next to each file, title below
+translations:
+  de:
+    title: 'Wähle deine Lektionen und Schwerpunkte'
