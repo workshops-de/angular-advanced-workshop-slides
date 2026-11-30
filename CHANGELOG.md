@@ -2,6 +2,14 @@
 
 Alle nennenswerten Änderungen an den Workshop-Lessons. Automatisch aus den Conventional Commits erzeugt (semantic-release).
 
+# [1.11.0](https://github.com/workshops-de/angular-advanced-workshop-slides/compare/v1.10.0...v1.11.0) (2026-11-30)
+
+
+### Features
+
+* add integration tests for book navigation and remote components ([8a7eb06](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/8a7eb06d894e8910010fcd491bcb944c31ab328a))
+* enhance task-creator documentation with German language support and templates ([1c266ae](https://github.com/workshops-de/angular-advanced-workshop-slides/commit/1c266ae2086ab6c7c31c2c54d37704a77c235195))
+
 # [1.10.0](https://github.com/workshops-de/angular-advanced-workshop-slides/compare/v1.9.1...v1.10.0) (2026-11-29)
 
 
