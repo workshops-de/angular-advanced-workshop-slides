@@ -4,3 +4,8 @@ category: General
 preparation: false
 estimated_time_in_minutes: 5
 always_unlocked: false
+
+# German translations: *.de.md next to each file, title below (see docs/translation-de.md)
+translations:
+  de:
+    title: 'Lerne die AppComponent kennen'
